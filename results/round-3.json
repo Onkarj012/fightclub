@@ -1,0 +1,3254 @@
+{
+  "round": 3,
+  "matches": [
+    {
+      "round": 3,
+      "match": "opus-vs-sol-01",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        131,
+        77
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-02",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        80,
+        133
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-03",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        147,
+        66
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-04",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        86,
+        112
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-05",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        130,
+        74
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-06",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        80,
+        122
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-07",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        140,
+        59
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-08",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        98,
+        111
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-09",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        134,
+        69
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-10",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        89,
+        125
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-11",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        123,
+        89
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 178,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r3.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-12",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        74,
+        130
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-13",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        138,
+        73
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-14",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        68,
+        131
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-15",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        123,
+        62
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-16",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        88,
+        121
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-17",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        143,
+        65
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 25,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r3.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-18",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        65,
+        125
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-19",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        129,
+        75
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-sol-20",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        87,
+        127
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-01",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        206,
+        18
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-02",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        9,
+        210
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-03",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        192,
+        29
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 61,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 61,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r3.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 62,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 76,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r3.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-04",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        10,
+        213
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-05",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        199,
+        20
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-06",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        10,
+        210
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-07",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        204,
+        14
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-08",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        19,
+        197
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-09",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        194,
+        26
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 18,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-10",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        13,
+        209
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-11",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        201,
+        21
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-12",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        18,
+        193
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-13",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        215,
+        3
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-14",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        5,
+        218
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-15",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        211,
+        9
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-16",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        21,
+        194
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-17",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        197,
+        24
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-18",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        24,
+        194
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-19",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        190,
+        29
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 111,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 126,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-grok-20",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        27,
+        186
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-01",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        77,
+        110
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-02",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        121,
+        75
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-03",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        70,
+        79
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-04",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        106,
+        83
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-05",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        82,
+        115
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-06",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        118,
+        89
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 195,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r3.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-07",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        76,
+        111
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-08",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        116,
+        79
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-09",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        74,
+        92
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-10",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        98,
+        79
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-11",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        70,
+        133
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-12",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        101,
+        76
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-13",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        69,
+        102
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-14",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        117,
+        72
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-15",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        79,
+        95
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-16",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        99,
+        84
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-17",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        106,
+        100
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-18",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        112,
+        87
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 193,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r3.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-19",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        63,
+        103
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-neon-20",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        105,
+        68
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-01",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        111,
+        92
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-02",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        77,
+        100
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-03",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        145,
+        61
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-04",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        73,
+        112
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-05",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        126,
+        83
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-06",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        87,
+        117
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-07",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        122,
+        63
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-08",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        92,
+        95
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-09",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        114,
+        97
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 11,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r3.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 17,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r3.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 20,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-10",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        75,
+        133
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-11",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        120,
+        85
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-12",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        83,
+        96
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-13",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        117,
+        77
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-14",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        68,
+        108
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-15",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        116,
+        63
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-16",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        76,
+        125
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-17",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        126,
+        52
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-18",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        80,
+        129
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-19",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        127,
+        77
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "opus-vs-haiku-20",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        44,
+        132
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-01",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        147,
+        78
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-02",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        64,
+        157
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-03",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        168,
+        55
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-04",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        81,
+        143
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-05",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        187,
+        36
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-06",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        60,
+        164
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-07",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        164,
+        61
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-08",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        42,
+        181
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-09",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        166,
+        57
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-10",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        82,
+        141
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-11",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        147,
+        78
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-12",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        64,
+        157
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-13",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        168,
+        55
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-14",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        81,
+        143
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-15",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        187,
+        36
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-16",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        60,
+        164
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-17",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        164,
+        61
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-18",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        42,
+        181
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-19",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        166,
+        57
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-grok-20",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        82,
+        141
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-01",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        88,
+        119
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-02",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        126,
+        63
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-03",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        54,
+        145
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-04",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        125,
+        70
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-05",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        63,
+        122
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-06",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        127,
+        76
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-07",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        57,
+        142
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-08",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        137,
+        63
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-09",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        92,
+        115
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-10",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        129,
+        64
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-11",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        88,
+        119
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-12",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        126,
+        63
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-13",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        54,
+        145
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-14",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        125,
+        70
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-15",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        63,
+        122
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-16",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        127,
+        76
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-17",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        57,
+        142
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-18",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        137,
+        63
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-19",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        92,
+        115
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-neon-20",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        129,
+        64
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-01",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        96,
+        124
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-02",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        137,
+        82
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-03",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        82,
+        135
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-04",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        117,
+        96
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-05",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        67,
+        136
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-06",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        116,
+        102
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-07",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        101,
+        120
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-08",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        133,
+        83
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-09",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        89,
+        121
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-10",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        145,
+        72
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-11",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        96,
+        124
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-12",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        137,
+        82
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-13",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        82,
+        135
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-14",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        117,
+        96
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-15",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        67,
+        136
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-16",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        116,
+        102
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-17",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        101,
+        120
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-18",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        133,
+        83
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-19",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        89,
+        121
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "sol-vs-haiku-20",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        145,
+        72
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-01",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        29,
+        185
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-02",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        205,
+        12
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-03",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        13,
+        200
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-04",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        218,
+        0
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-05",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        16,
+        204
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-06",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        205,
+        9
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-07",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        10,
+        212
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-08",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        181,
+        16
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-09",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        13,
+        200
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-10",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        204,
+        11
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-11",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        29,
+        185
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-12",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        205,
+        12
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-13",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        13,
+        200
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-14",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        218,
+        0
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-15",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        16,
+        204
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-16",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        205,
+        9
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-17",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        10,
+        212
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-18",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        181,
+        16
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-19",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        13,
+        200
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-neon-20",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        204,
+        11
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-01",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        30,
+        195
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-02",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        196,
+        29
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-03",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        39,
+        186
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-04",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        158,
+        67
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-05",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        38,
+        187
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-06",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        194,
+        31
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-07",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        24,
+        199
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-08",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        186,
+        39
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-09",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        22,
+        203
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-10",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        184,
+        41
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-11",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        30,
+        195
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-12",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        196,
+        29
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-13",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        39,
+        186
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-14",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        158,
+        67
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-15",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        38,
+        187
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-16",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        194,
+        31
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-17",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        24,
+        199
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-18",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        186,
+        39
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-19",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        22,
+        203
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "grok-vs-haiku-20",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        184,
+        41
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-01",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        128,
+        72
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-02",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        68,
+        119
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-03",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        129,
+        71
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-04",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        78,
+        118
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-05",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        119,
+        67
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-06",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        56,
+        118
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-07",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        135,
+        57
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-08",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        54,
+        103
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-09",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        114,
+        66
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-10",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        63,
+        142
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-11",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        128,
+        72
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-12",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        68,
+        119
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-13",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        129,
+        71
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-14",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        78,
+        118
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-15",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        119,
+        67
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-16",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        56,
+        118
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-17",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        135,
+        57
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-18",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        54,
+        103
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-19",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        114,
+        66
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 3,
+      "match": "neon-vs-haiku-20",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        63,
+        142
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    }
+  ],
+  "standings": [
+    {
+      "name": "neon",
+      "wins": 79,
+      "draws": 0,
+      "losses": 1,
+      "points": 237,
+      "territory": 11185,
+      "against": 4500,
+      "win_rate": 0.9875,
+      "territory_diff": 6685
+    },
+    {
+      "name": "opus",
+      "wins": 61,
+      "draws": 0,
+      "losses": 19,
+      "points": 183,
+      "territory": 10537,
+      "against": 5511,
+      "win_rate": 0.7625,
+      "territory_diff": 5026
+    },
+    {
+      "name": "haiku",
+      "wins": 40,
+      "draws": 0,
+      "losses": 40,
+      "points": 120,
+      "territory": 9153,
+      "against": 7281,
+      "win_rate": 0.5,
+      "territory_diff": 1872
+    },
+    {
+      "name": "sol",
+      "wins": 20,
+      "draws": 0,
+      "losses": 60,
+      "points": 60,
+      "territory": 7880,
+      "against": 8949,
+      "win_rate": 0.25,
+      "territory_diff": -1069
+    },
+    {
+      "name": "grok",
+      "wins": 0,
+      "draws": 0,
+      "losses": 80,
+      "points": 0,
+      "territory": 2559,
+      "against": 15073,
+      "win_rate": 0.0,
+      "territory_diff": -12514
+    }
+  ],
+  "failures": [
+    {
+      "turn": 178,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-sol-11.json"
+    },
+    {
+      "turn": 25,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-sol-17.json"
+    },
+    {
+      "turn": 61,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-grok-03.json"
+    },
+    {
+      "turn": 61,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-grok-03.json"
+    },
+    {
+      "turn": 62,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-grok-03.json"
+    },
+    {
+      "turn": 76,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-grok-03.json"
+    },
+    {
+      "turn": 18,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-grok-09.json"
+    },
+    {
+      "turn": 111,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-grok-19.json"
+    },
+    {
+      "turn": 126,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-grok-19.json"
+    },
+    {
+      "turn": 195,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-neon-06.json"
+    },
+    {
+      "turn": 193,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-neon-18.json"
+    },
+    {
+      "turn": 11,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-haiku-09.json"
+    },
+    {
+      "turn": 17,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-haiku-09.json"
+    },
+    {
+      "turn": 20,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r3.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-haiku-09.json"
+    }
+  ]
+}

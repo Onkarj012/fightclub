@@ -1,0 +1,3639 @@
+{
+  "round": 2,
+  "matches": [
+    {
+      "round": 2,
+      "match": "opus-vs-sol-01",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        103,
+        103
+      ],
+      "winner": null,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-02",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        76,
+        92
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 97,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-03",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        114,
+        80
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-04",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        72,
+        83
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-05",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        96,
+        104
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-06",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        69,
+        100
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 185,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 185,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 186,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-07",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        106,
+        110
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-08",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        82,
+        102
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-09",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        96,
+        81
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 104,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 105,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-10",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        65,
+        69
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 88,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-11",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        103,
+        103
+      ],
+      "winner": null,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-12",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        90,
+        107
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-13",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        114,
+        80
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-14",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        72,
+        83
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-15",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        96,
+        104
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-16",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        72,
+        94
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-17",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        106,
+        110
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-18",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        76,
+        88
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-19",
+      "players": [
+        "opus",
+        "sol"
+      ],
+      "scores": [
+        84,
+        85
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-sol-20",
+      "players": [
+        "sol",
+        "opus"
+      ],
+      "scores": [
+        60,
+        97
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-01",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        110,
+        106
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-02",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        98,
+        108
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-03",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        105,
+        95
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-04",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        101,
+        86
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 84,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-05",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        92,
+        114
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-06",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        101,
+        90
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-07",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        107,
+        96
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-08",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        98,
+        108
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-09",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        118,
+        70
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 43,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-10",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        80,
+        103
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-11",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        110,
+        106
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-12",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        82,
+        118
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 105,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-13",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        105,
+        95
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-14",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        74,
+        130
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-15",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        92,
+        114
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-16",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        101,
+        90
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-17",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        107,
+        96
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-18",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        98,
+        108
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-19",
+      "players": [
+        "opus",
+        "grok"
+      ],
+      "scores": [
+        105,
+        85
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-grok-20",
+      "players": [
+        "grok",
+        "opus"
+      ],
+      "scores": [
+        82,
+        106
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 127,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-01",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        79,
+        123
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-02",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        91,
+        81
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-03",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        86,
+        90
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-04",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        101,
+        74
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-05",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        52,
+        68
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-06",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        106,
+        90
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-07",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        76,
+        95
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-08",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        87,
+        70
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-09",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        94,
+        87
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-10",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        123,
+        86
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-11",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        79,
+        123
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-12",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        91,
+        81
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-13",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        86,
+        90
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-14",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        101,
+        74
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-15",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        58,
+        62
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-16",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        106,
+        90
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-17",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        74,
+        100
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 175,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 175,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-18",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        87,
+        70
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-19",
+      "players": [
+        "opus",
+        "neon"
+      ],
+      "scores": [
+        94,
+        87
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-neon-20",
+      "players": [
+        "neon",
+        "opus"
+      ],
+      "scores": [
+        108,
+        70
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-01",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        100,
+        85
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-02",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        71,
+        118
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-03",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        145,
+        65
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 29,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-04",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        92,
+        110
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 73,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 87,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-05",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        132,
+        76
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 190,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-06",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        91,
+        109
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-07",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        126,
+        72
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 164,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 164,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-08",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        73,
+        120
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-09",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        142,
+        73
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-10",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        71,
+        135
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-11",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        119,
+        89
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 19,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-12",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        73,
+        126
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-13",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        122,
+        80
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-14",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        77,
+        105
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-15",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        132,
+        75
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-16",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        91,
+        109
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-17",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        124,
+        72
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-18",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        72,
+        122
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-19",
+      "players": [
+        "opus",
+        "haiku"
+      ],
+      "scores": [
+        142,
+        73
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "opus-vs-haiku-20",
+      "players": [
+        "haiku",
+        "opus"
+      ],
+      "scores": [
+        71,
+        135
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-01",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        116,
+        85
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 75,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-02",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        79,
+        102
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-03",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        106,
+        70
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-04",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        109,
+        103
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-05",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        81,
+        130
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-06",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        101,
+        94
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-07",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        115,
+        68
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-08",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        89,
+        120
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-09",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        113,
+        95
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 34,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-10",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        123,
+        76
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-11",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        112,
+        88
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-12",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        79,
+        102
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-13",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        106,
+        70
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-14",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        109,
+        103
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-15",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        91,
+        126
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 86,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-16",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        101,
+        94
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-17",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        115,
+        68
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-18",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        89,
+        120
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-19",
+      "players": [
+        "sol",
+        "grok"
+      ],
+      "scores": [
+        107,
+        111
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 3,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-grok-20",
+      "players": [
+        "grok",
+        "sol"
+      ],
+      "scores": [
+        123,
+        76
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-01",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        77,
+        101
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-02",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        100,
+        83
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-03",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        78,
+        102
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-04",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        93,
+        61
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 182,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-05",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        58,
+        94
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-06",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        98,
+        79
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-07",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        69,
+        89
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 7,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-08",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        80,
+        66
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-09",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        93,
+        94
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-10",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        98,
+        69
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-11",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        76,
+        110
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 94,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-12",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        100,
+        83
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-13",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        78,
+        102
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-14",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        91,
+        63
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-15",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        58,
+        94
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-16",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        98,
+        79
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-17",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        91,
+        95
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-18",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        77,
+        69
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 196,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-19",
+      "players": [
+        "sol",
+        "neon"
+      ],
+      "scores": [
+        93,
+        94
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-neon-20",
+      "players": [
+        "neon",
+        "sol"
+      ],
+      "scores": [
+        98,
+        69
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-01",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        102,
+        98
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-02",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        81,
+        128
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-03",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        128,
+        80
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-04",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        82,
+        118
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-05",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        93,
+        111
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-06",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        82,
+        132
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-07",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        98,
+        107
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-08",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        86,
+        126
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-09",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        76,
+        86
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-10",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        87,
+        122
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-11",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        102,
+        98
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-12",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        81,
+        128
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-13",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        128,
+        80
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-14",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        82,
+        118
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-15",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        93,
+        111
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-16",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        82,
+        132
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-17",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        98,
+        107
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-18",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        86,
+        126
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-19",
+      "players": [
+        "sol",
+        "haiku"
+      ],
+      "scores": [
+        100,
+        75
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 80,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "sol-vs-haiku-20",
+      "players": [
+        "haiku",
+        "sol"
+      ],
+      "scores": [
+        87,
+        122
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-01",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        28,
+        120
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-02",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        110,
+        89
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-03",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        73,
+        119
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-04",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        106,
+        50
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-05",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        107,
+        109
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-06",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        128,
+        71
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-07",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        84,
+        113
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-08",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        118,
+        48
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 98,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-09",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        45,
+        121
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-10",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        106,
+        92
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-11",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        28,
+        120
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-12",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        110,
+        89
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-13",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        73,
+        119
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-14",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        106,
+        50
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-15",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        107,
+        109
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-16",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        128,
+        71
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-17",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        84,
+        113
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-18",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        124,
+        68
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-19",
+      "players": [
+        "grok",
+        "neon"
+      ],
+      "scores": [
+        45,
+        121
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-neon-20",
+      "players": [
+        "neon",
+        "grok"
+      ],
+      "scores": [
+        106,
+        92
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-01",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        91,
+        125
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-02",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        106,
+        99
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-03",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        96,
+        93
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-04",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        109,
+        107
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-05",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        84,
+        123
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-06",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        106,
+        101
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 38,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 53,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-07",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        74,
+        117
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-08",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        90,
+        122
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-09",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        108,
+        92
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-10",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        87,
+        112
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-11",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        91,
+        125
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-12",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        106,
+        99
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-13",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        96,
+        93
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-14",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        109,
+        107
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-15",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        84,
+        123
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-16",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        68,
+        139
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-17",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        74,
+        117
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-18",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        108,
+        83
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 5,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-19",
+      "players": [
+        "grok",
+        "haiku"
+      ],
+      "scores": [
+        108,
+        92
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "grok-vs-haiku-20",
+      "players": [
+        "haiku",
+        "grok"
+      ],
+      "scores": [
+        87,
+        112
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-01",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        128,
+        66
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 192,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-02",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        63,
+        129
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 182,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 183,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 184,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-03",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        104,
+        84
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": [
+        {
+          "turn": 10,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 10,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 30,
+          "player": 0,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 48,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        },
+        {
+          "turn": 95,
+          "player": 1,
+          "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+          "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-04",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        82,
+        110
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-05",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        102,
+        54
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-06",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        53,
+        111
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-07",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        97,
+        83
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-08",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        63,
+        135
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-09",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        119,
+        72
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-10",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        74,
+        127
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-11",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        132,
+        59
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-12",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        67,
+        124
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-13",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        125,
+        70
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-14",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        82,
+        110
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-15",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        102,
+        54
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-16",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        53,
+        111
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-17",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        97,
+        83
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-18",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        63,
+        135
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-19",
+      "players": [
+        "neon",
+        "haiku"
+      ],
+      "scores": [
+        119,
+        72
+      ],
+      "winner": 0,
+      "turn": 200,
+      "failures": []
+    },
+    {
+      "round": 2,
+      "match": "neon-vs-haiku-20",
+      "players": [
+        "haiku",
+        "neon"
+      ],
+      "scores": [
+        74,
+        127
+      ],
+      "winner": 1,
+      "turn": 200,
+      "failures": []
+    }
+  ],
+  "standings": [
+    {
+      "name": "neon",
+      "wins": 78,
+      "draws": 0,
+      "losses": 2,
+      "points": 234,
+      "territory": 8484,
+      "against": 5821,
+      "win_rate": 0.975,
+      "territory_diff": 2663
+    },
+    {
+      "name": "opus",
+      "wins": 50,
+      "draws": 2,
+      "losses": 28,
+      "points": 152,
+      "territory": 8068,
+      "against": 7054,
+      "win_rate": 0.6375,
+      "territory_diff": 1014
+    },
+    {
+      "name": "sol",
+      "wins": 31,
+      "draws": 2,
+      "losses": 47,
+      "points": 95,
+      "territory": 7508,
+      "against": 7543,
+      "win_rate": 0.4,
+      "territory_diff": -35
+    },
+    {
+      "name": "grok",
+      "wins": 22,
+      "draws": 0,
+      "losses": 58,
+      "points": 66,
+      "territory": 7186,
+      "against": 8532,
+      "win_rate": 0.275,
+      "territory_diff": -1346
+    },
+    {
+      "name": "haiku",
+      "wins": 17,
+      "draws": 0,
+      "losses": 63,
+      "points": 51,
+      "territory": 6778,
+      "against": 9074,
+      "win_rate": 0.2125,
+      "territory_diff": -2296
+    }
+  ],
+  "failures": [
+    {
+      "turn": 97,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-sol-02.json"
+    },
+    {
+      "turn": 185,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-sol-06.json"
+    },
+    {
+      "turn": 185,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-sol-06.json"
+    },
+    {
+      "turn": 186,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-sol-06.json"
+    },
+    {
+      "turn": 104,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-sol-09.json"
+    },
+    {
+      "turn": 105,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-sol-09.json"
+    },
+    {
+      "turn": 88,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-sol-10.json"
+    },
+    {
+      "turn": 84,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-grok-04.json"
+    },
+    {
+      "turn": 43,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-grok-09.json"
+    },
+    {
+      "turn": 105,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-grok-12.json"
+    },
+    {
+      "turn": 127,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-grok-20.json"
+    },
+    {
+      "turn": 175,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-neon-17.json"
+    },
+    {
+      "turn": 175,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-neon-17.json"
+    },
+    {
+      "turn": 29,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-haiku-03.json"
+    },
+    {
+      "turn": 73,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-haiku-04.json"
+    },
+    {
+      "turn": 87,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-haiku-04.json"
+    },
+    {
+      "turn": 190,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-haiku-05.json"
+    },
+    {
+      "turn": 164,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-haiku-07.json"
+    },
+    {
+      "turn": 164,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-haiku-07.json"
+    },
+    {
+      "turn": 19,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/opus/r2.py']' timed out after 0.1 seconds",
+      "match": "opus-vs-haiku-11.json"
+    },
+    {
+      "turn": 75,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds",
+      "match": "sol-vs-grok-01.json"
+    },
+    {
+      "turn": 34,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds",
+      "match": "sol-vs-grok-09.json"
+    },
+    {
+      "turn": 86,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds",
+      "match": "sol-vs-grok-15.json"
+    },
+    {
+      "turn": 3,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/grok/r2.py']' timed out after 0.1 seconds",
+      "match": "sol-vs-grok-19.json"
+    },
+    {
+      "turn": 182,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/sol/r2.py']' timed out after 0.1 seconds",
+      "match": "sol-vs-neon-04.json"
+    },
+    {
+      "turn": 7,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds",
+      "match": "sol-vs-neon-07.json"
+    },
+    {
+      "turn": 94,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds",
+      "match": "sol-vs-neon-11.json"
+    },
+    {
+      "turn": 196,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds",
+      "match": "sol-vs-neon-18.json"
+    },
+    {
+      "turn": 80,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "sol-vs-haiku-19.json"
+    },
+    {
+      "turn": 98,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds",
+      "match": "grok-vs-neon-08.json"
+    },
+    {
+      "turn": 38,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "grok-vs-haiku-06.json"
+    },
+    {
+      "turn": 53,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "grok-vs-haiku-06.json"
+    },
+    {
+      "turn": 5,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "grok-vs-haiku-18.json"
+    },
+    {
+      "turn": 192,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds",
+      "match": "neon-vs-haiku-01.json"
+    },
+    {
+      "turn": 182,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "neon-vs-haiku-02.json"
+    },
+    {
+      "turn": 183,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "neon-vs-haiku-02.json"
+    },
+    {
+      "turn": 184,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "neon-vs-haiku-02.json"
+    },
+    {
+      "turn": 10,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds",
+      "match": "neon-vs-haiku-03.json"
+    },
+    {
+      "turn": 10,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "neon-vs-haiku-03.json"
+    },
+    {
+      "turn": 30,
+      "player": 0,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/neon/r2.py']' timed out after 0.1 seconds",
+      "match": "neon-vs-haiku-03.json"
+    },
+    {
+      "turn": 48,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "neon-vs-haiku-03.json"
+    },
+    {
+      "turn": 95,
+      "player": 1,
+      "bot": "/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py",
+      "error": "Command '['/Users/onkarj012/Projects/fun/fightclub/.venv/bin/python3', '/Users/onkarj012/Projects/fun/fightclub/bots/haiku/r2.py']' timed out after 0.1 seconds",
+      "match": "neon-vs-haiku-03.json"
+    }
+  ]
+}
